@@ -32,3 +32,5 @@ my-app/
 Use the issue templates for bug reports and feature requests.
 ## License
 MIT
+
+Test line
