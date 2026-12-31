@@ -1,0 +1,8 @@
+# Last matching pattern wins, so put general rules first.
+# Default owner for everything
+* @your-username
+# Specific areas
+/src/ @your-username @teammate-username
+/.github/ @your-username
+/docs/ @teammate-username
+*.md @teammate-username
